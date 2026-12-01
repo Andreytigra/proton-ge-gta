@@ -969,7 +969,7 @@ apply_all_in_dir() {
     apply_patch "../patches/wine-hotfixes/pending/winewayland-put-off-the-toplevel-role-for-server-side-decorations.patch"
 
     echo "GTA6 perfomance patches"
-    apply_patch "../gta6-patch.patch"
+    apply_patch "../patches/gta6-patch.patch"
 
     echo "WINE: RUN AUTOCONF TOOLS/MAKE_REQUESTS"
     autoreconf -f
