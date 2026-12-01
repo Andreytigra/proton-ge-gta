@@ -968,6 +968,9 @@ apply_all_in_dir() {
     echo "WINE: -WAYLAND- put off the toplevel role for server side decorations (NieR:Automata minimized itself in fullscreen mode on KDE since 11-13, #1035)"
     apply_patch "../patches/wine-hotfixes/pending/winewayland-put-off-the-toplevel-role-for-server-side-decorations.patch"
 
+    echo "GTA6 perfomance patches"
+    apply_patch "../gta6-patch.patch"
+
     echo "WINE: RUN AUTOCONF TOOLS/MAKE_REQUESTS"
     autoreconf -f
     ./tools/make_requests
